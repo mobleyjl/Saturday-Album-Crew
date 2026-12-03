@@ -1,5 +1,5 @@
 // Saturday Album Club listening history.
-// One object per Saturday, from the start of the series through 2026-11-21.
+// One object per Saturday, from the start of the series through 2026-11-28.
 
 const albumHistory = [
   {
@@ -2974,5 +2974,18 @@ I’ve always loved this album because of its laid back sound and chill vibe. No
 
 So my pick this week is Tom Petty : Highway Companion.`,
     coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/b0/a9/f9b0a923-32a1-c5fc-88e3-4803c13d8611/093624937340.jpg/1200x1200bb.jpg",
+  },
+  {
+    date: "2026-11-28",
+    person: "Casey",
+    artist: "Bobby Charles",
+    album: "self-titled",
+    notes: "",
+    writeup: `As we wrap up Last Waltz 50th anniversary week, let’s listen to the self-titled solo album of someone who performed in the concert. A guy I used to work with introduced me to this album about 10 years ago, and it has been in my rotation ever since.
+
+Hailing from the swamplands of Louisiana, Bobby Charles was a great songwriter whose work was often performed by others. He wrote “See Ya Later, Alligator” and some songs made famous by Fats Domino. While he doesn’t appear in the movie, the track “Down South in New Orleans” is on the album and is a great tune. This record is filled with good songs, but everyone’s favorite usually ends up being “Small Town Talk,” especially people who grew up in small towns.
+
+Happy Iron Bowl, gents! Let’s all be there for Kraus.`,
+    coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/35/bb/90/35bb908c-089e-5305-57c1-2bfdd65d17bc/mzi.rqyacucv.jpg/1200x1200bb.jpg",
   }
 ];
