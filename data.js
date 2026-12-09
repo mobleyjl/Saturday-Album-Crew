@@ -1,5 +1,5 @@
 // Saturday Album Club listening history.
-// One object per Saturday, from the start of the series through 2026-11-28.
+// One object per Saturday, from the start of the series through 2026-12-05.
 
 const albumHistory = [
   {
@@ -2987,5 +2987,20 @@ Hailing from the swamplands of Louisiana, Bobby Charles was a great songwriter w
 
 Happy Iron Bowl, gents! Let’s all be there for Kraus.`,
     coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/35/bb/90/35bb908c-089e-5305-57c1-2bfdd65d17bc/mzi.rqyacucv.jpg/1200x1200bb.jpg",
+  },
+  {
+    date: "2026-12-05",
+    person: "Jeremy",
+    artist: "Alison Krauss and Union Station",
+    album: "Live",
+    notes: "",
+    writeup: `It’s 2003, one of my roommates just walked in with a twenty box of bud lights and some devils lettuce. The PlayStation 2 is already on and I’m beating up on USC in NCAA football. I’ve referenced a similar scene with a prior pick but this one was always on the short list when we were just chillin. I’ve bet I’ve listened to it 50+ times over the years.
+
+Tonight’s pick was recorded over two nights in Louisville back in 2002. It’s a little bluegrass, a little country, a little gospel, and even a few unexpected covers. There’s a version of a Little Feat song, a classic from The Foundations, and a little O Brother, Where Art Thou? thrown in for good measure.
+
+As we already know this group has an almost ridiculous amount of musical talent, and the live setting gives everyone room to show it off.
+
+We’ve previously visited a later studio album from this group. This time we’re going back a couple of years to hear a different side of them. It was originally a double live over two nights. Disc 1 stopped at Faraway Land, but hang in as long as you can! Tonight we’re making a return trip with Alison Krauss & Union Station – Live.`,
+    coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/df/46/e2df46cb-001e-1b03-9dd1-a34dd799e38a/00888072369566.rgb.jpg/1200x1200bb.jpg",
   }
 ];
