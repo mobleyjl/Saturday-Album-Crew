@@ -1,5 +1,5 @@
 // Saturday Album Club listening history.
-// One object per Saturday, from the start of the series through 2026-12-05.
+// One object per Saturday, from the start of the series through 2026-12-12.
 
 const albumHistory = [
   {
@@ -3002,5 +3002,14 @@ As we already know this group has an almost ridiculous amount of musical talent,
 
 We’ve previously visited a later studio album from this group. This time we’re going back a couple of years to hear a different side of them. It was originally a double live over two nights. Disc 1 stopped at Faraway Land, but hang in as long as you can! Tonight we’re making a return trip with Alison Krauss & Union Station – Live.`,
     coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/df/46/e2df46cb-001e-1b03-9dd1-a34dd799e38a/00888072369566.rgb.jpg/1200x1200bb.jpg",
+  },
+  {
+    date: "2026-12-12",
+    person: "Brian",
+    artist: "Jackson Browne",
+    album: "Running on Empty",
+    notes: "",
+    writeup: `Right out of college, I moved to Mobile AL for my first teaching job. While living down there, I got turned onto this artist by my sister and brother-in-law who had just seen him perform at a small venue down there. I knew of him, and some of his more famous hits. However, once I purchased a few of his CD’s from a new online book and music store called Amazon, I really fell in love with his songwriting and creativity. Anyone who could write a really great-sounding song about jacking off is someone I could appreciate. I moved back to Charlotte less than two years later and all of my CD’s got stolen out of my car, so I kind of stopped listening to him. I recently caught a song of his on Sirius and added him to my SAC list. I had forgotten how much I enjoyed this album back in the late 90’s. Lace up your Forrest Gump running shoes and get ready to enjoy a little music from Jackson Browne.`,
+    coverUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/95/f7/f3/95f7f3a3-d793-fb71-572d-4dbd686e5252/603497851195.jpg/1200x1200bb.jpg",
   }
 ];
